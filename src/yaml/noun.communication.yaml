@@ -2521,8 +2521,8 @@
   - ghost word
   partOfSpeech: n
   wikidata:
-  - Q2398560
   - Q1511109
+  - Q2398560
 06311183-n:
   definition:
   - (linguistics) the form of a word after all affixes are removed
@@ -4364,6 +4364,7 @@
   - recipient role
   - recipient
   partOfSpeech: n
+  wikidata: Q20820253
 06344278-n:
   definition:
   - the semantic role of the noun phrase whose referent exists only by virtue of the
@@ -27316,8 +27317,8 @@
   - half-truth
   partOfSpeech: n
   wikidata:
-  - Q3234422
   - Q2104404
+  - Q3234422
 06771409-n:
   definition:
   - a showy misrepresentation intended to conceal something unpleasant
