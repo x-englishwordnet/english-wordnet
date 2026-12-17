@@ -32,8 +32,8 @@
   definition:
   - in every practical sense
   example:
-  - to all intents and purposes the case is closed
-  - the rest are for all practical purposes useless
+  - To all intents and purposes the case is closed.
+  - The rest are for all practical purposes useless.
   ili: i18501
   members:
   - for all practical purposes
@@ -71,7 +71,7 @@
   definition:
   - with respect to chronology
   example:
-  - he is chronologically older
+  - He is chronologically older.
   ili: i18526
   members:
   - chronologically
@@ -80,7 +80,7 @@
   definition:
   - in a clinical manner
   example:
-  - she is clinically qualified
+  - She is clinically qualified.
   ili: i18527
   members:
   - clinically
@@ -98,7 +98,7 @@
   definition:
   - with regard to sound or the ear
   example:
-  - the new musical was visually and aurally appealing
+  - The new musical was visually and aurally appealing.
   ili: i18598
   members:
   - aurally
@@ -107,7 +107,7 @@
   definition:
   - in a commercial manner
   example:
-  - the product is commercially available
+  - The product is commercially available.
   ili: i18604
   members:
   - commercially
@@ -116,7 +116,7 @@
   definition:
   - with respect to statistics
   example:
-  - this is statistically impossible
+  - This is statistically impossible.
   ili: i18616
   members:
   - statistically
@@ -125,7 +125,7 @@
   definition:
   - with respect to thermodynamics
   example:
-  - this phenomenon is thermodynamically impossible
+  - This phenomenon is thermodynamically impossible.
   ili: i18617
   members:
   - thermodynamically
@@ -134,7 +134,7 @@
   definition:
   - by virtue of a contract
   example:
-  - they were contractually responsible
+  - They were contractually responsible.
   ili: i18628
   members:
   - contractually
@@ -143,7 +143,7 @@
   definition:
   - in relation to eschatology
   example:
-  - even atheists can be eschatologically minded
+  - Even atheists can be eschatologically minded.
   ili: i18659
   members:
   - eschatologically
@@ -181,7 +181,7 @@
   definition:
   - in reality
   example:
-  - she is very kind at heart
+  - She is very kind at heart.
   ili: i18794
   members:
   - at heart
@@ -194,7 +194,7 @@
   definition:
   - in that matter; in that respect; on that point
   example:
-  - I agree with you there
+  - I agree with you there.
   ili: i18830
   members:
   - there
@@ -203,7 +203,7 @@
   definition:
   - with respect to history
   example:
-  - this is historically interesting
+  - This is historically interesting.
   ili: i18831
   members:
   - historically
@@ -212,7 +212,7 @@
   definition:
   - throughout history
   example:
-  - historically they have never coexisted peacefully
+  - Historically they have never coexisted peacefully.
   ili: i18832
   members:
   - historically
@@ -221,7 +221,7 @@
   definition:
   - with respect to science; in a scientific way
   example:
-  - this is scientifically interesting
+  - This is scientifically interesting.
   ili: i18834
   members:
   - scientifically
@@ -239,7 +239,7 @@
   definition:
   - with respect to the whole earth
   example:
-  - think globally, not locally
+  - Think globally, not locally.
   members:
   - globally
   partOfSpeech: r
@@ -265,7 +265,7 @@
   definition:
   - in accord with physical laws
   example:
-  - it is physically impossible
+  - It is physically impossible.
   ili: i18871
   members:
   - physically
@@ -302,7 +302,7 @@
   definition:
   - in regard to academic matters
   example:
-  - academically, this is a good school
+  - Academically, this is a good school.
   ili: i18912
   members:
   - academically
@@ -311,7 +311,7 @@
   definition:
   - on the basis of axioms
   example:
-  - this is axiomatically given
+  - This is axiomatically given.
   ili: i18915
   members:
   - axiomatically
@@ -320,7 +320,7 @@
   definition:
   - according to the constitution
   example:
-  - this was constitutionally ruled out
+  - This was constitutionally ruled out.
   ili: i18919
   members:
   - constitutionally
@@ -329,7 +329,7 @@
   definition:
   - with respect to economic science
   example:
-  - economically this proposal makes no sense
+  - Economically this proposal makes no sense.
   ili: i18926
   members:
   - economically
@@ -338,7 +338,7 @@
   definition:
   - with respect to the economic system
   example:
-  - economically the country is worse off
+  - Economically the country is worse off.
   ili: i18927
   members:
   - economically
@@ -347,7 +347,7 @@
   definition:
   - with respect to ethnicity
   example:
-  - the neighborhood is ethnically diverse
+  - The neighborhood is ethnically diverse.
   ili: i18930
   members:
   - ethnically
@@ -356,7 +356,7 @@
   definition:
   - by federal government
   example:
-  - it's federally regulated
+  - It's federally regulated.
   ili: i18931
   members:
   - federally
@@ -384,7 +384,7 @@
   definition:
   - in name only
   example:
-  - nominally he is the boss
+  - Nominally he is the boss.
   ili: i18943
   members:
   - nominally
@@ -457,8 +457,8 @@
   definition:
   - according to the exact meaning; according to the facts
   example:
-  - technically, a bank's reserves belong to the stockholders
-  - technically, the term is no longer used by experts
+  - Technically, a bank's reserves belong to the stockholders.
+  - Technically, the term is no longer used by experts.
   ili: i18961
   members:
   - technically
@@ -514,7 +514,7 @@
   definition:
   - by the theory of relativity
   example:
-  - this is relativistically impossible
+  - This is relativistically impossible.
   ili: i18986
   members:
   - relativistically
@@ -707,7 +707,7 @@
   definition:
   - in a metaphysical manner
   example:
-  - he thinks metaphysically
+  - He thinks metaphysically.
   ili: i19025
   members:
   - metaphysically
@@ -797,7 +797,7 @@
   definition:
   - especially; in particular
   example:
-  - notably in the social sciences, the professors teach too much
+  - Notably in the social sciences, the professors teach too much.
   ili: i19065
   members:
   - notably
@@ -806,7 +806,7 @@
   definition:
   - with respect to geometry
   example:
-  - this shape is geometrically interesting
+  - This shape is geometrically interesting.
   ili: i19084
   members:
   - geometrically
@@ -861,7 +861,7 @@
   definition:
   - from some points of view
   example:
-  - she was right in a way
+  - She was right in a way.
   ili: i19138
   members:
   - in a way
@@ -870,8 +870,8 @@
   definition:
   - as a fact or based on fact
   example:
-  - they learn much, factually, about the problems of retirement and provision for
-    old age, and, psychologically, in the sharing of their thoughts on retirement
+  - They learn much, factually, about the problems of retirement and provision for
+    old age, and, psychologically, in the sharing of their thoughts on retirement.
   ili: i19139
   members:
   - factually
@@ -890,7 +890,7 @@
   definition:
   - in theory; according to the assumed facts
   example:
-  - on paper the candidate seems promising
+  - On paper the candidate seems promising.
   ili: i19295
   members:
   - theoretically
@@ -900,7 +900,7 @@
   definition:
   - with that general meaning
   example:
-  - she said something to that effect
+  - She said something to that effect.
   ili: i19314
   members:
   - to that effect
@@ -938,7 +938,7 @@
   definition:
   - in concrete terms
   example:
-  - concretely, this meant that he was broke
+  - Concretely, this meant that he was broke.
   ili: i19504
   members:
   - concretely
@@ -947,7 +947,7 @@
   definition:
   - with respect to socioeconomic factors
   example:
-  - they are far apart socioeconomically
+  - They are far apart socioeconomically.
   ili: i19543
   members:
   - socioeconomically
@@ -956,7 +956,7 @@
   definition:
   - from a financial point of view
   example:
-  - this was financially unattractive
+  - This was financially unattractive.
   ili: i19569
   members:
   - financially
@@ -965,7 +965,7 @@
   definition:
   - from a psychic point of view
   example:
-  - he was psychically blind
+  - He was psychically blind.
   ili: i19570
   members:
   - psychically
@@ -974,7 +974,7 @@
   definition:
   - by custom; according to common practice
   example:
-  - children are customarily expected to be seen but not heard
+  - Children are customarily expected to be seen but not heard.
   ili: i19596
   members:
   - customarily
@@ -983,7 +983,7 @@
   definition:
   - in a spiritual manner
   example:
-  - the ninth century was the spiritually freest period
+  - The ninth century was the spiritually freest period.
   ili: i19599
   members:
   - spiritually
@@ -992,7 +992,7 @@
   definition:
   - by means of an editorial
   example:
-  - the paper commented editorially on the scandal
+  - The paper commented editorially on the scandal.
   ili: i19700
   members:
   - editorially
@@ -1001,7 +1001,7 @@
   definition:
   - in an anachronistic manner
   example:
-  - let's look at this phenomenon anachronistically
+  - Let's look at this phenomenon anachronistically.
   ili: i19709
   members:
   - anachronistically
@@ -1010,7 +1010,7 @@
   definition:
   - with respect to geography
   example:
-  - they are geographically closer to the center of town
+  - They are geographically closer to the center of town.
   ili: i19739
   members:
   - geographically
@@ -1019,7 +1019,7 @@
   definition:
   - by virtue of analysis
   example:
-  - assuming that the distinction is maintained, one may ask which is to be analytically
+  - Assuming that the distinction is maintained, one may ask which is to be analytically
     prior?
   ili: i19797
   members:
@@ -1029,7 +1029,7 @@
   definition:
   - with respect to structure
   example:
-  - structurally, the organization is healthy
+  - Structurally, the organization is healthy.
   ili: i19819
   members:
   - structurally
@@ -1038,7 +1038,7 @@
   definition:
   - in a quantitative manner
   example:
-  - this can be expressed quantitatively
+  - This can be expressed quantitatively.
   ili: i19841
   members:
   - quantitatively
@@ -1047,7 +1047,7 @@
   definition:
   - in a dialectic manner
   example:
-  - his religiousness is dialectically related to his sinfulness
+  - His religiousness is dialectically related to his sinfulness.
   ili: i19853
   members:
   - dialectically
@@ -1066,7 +1066,7 @@
   definition:
   - by law; conforming to the law
   example:
-  - we are lawfully wedded now
+  - We are lawfully wedded now.
   ili: i19883
   members:
   - legally
@@ -1086,7 +1086,7 @@
   definition:
   - by virtue of position
   example:
-  - the president sat on the committee ex officio
+  - The president sat on the committee ex officio.
   ili: i19889
   members:
   - ex officio
@@ -1106,7 +1106,7 @@
   definition:
   - in a tasteful way
   example:
-  - this building is aesthetically very pleasing
+  - This building is aesthetically very pleasing.
   ili: i19966
   members:
   - aesthetically
@@ -1116,7 +1116,7 @@
   definition:
   - by or for an administrator
   example:
-  - this decision was made administratively
+  - This decision was made administratively.
   ili: i19993
   members:
   - administratively
@@ -1125,7 +1125,7 @@
   definition:
   - with regard to architecture
   example:
-  - this building is ugly, but architecturally interesting
+  - This building is ugly, but architecturally interesting.
   ili: i20014
   members:
   - architecturally
@@ -1134,7 +1134,7 @@
   definition:
   - with respect to arithmetic
   example:
-  - this problem is arithmetically easy
+  - This problem is arithmetically easy.
   ili: i20039
   members:
   - arithmetically
@@ -1143,7 +1143,7 @@
   definition:
   - with respect to bureaucracy
   example:
-  - it's bureaucratically complicated
+  - It's bureaucratically complicated.
   ili: i20110
   members:
   - bureaucratically
@@ -1152,7 +1152,7 @@
   definition:
   - with respect to climate
   example:
-  - they were used to a climatically different environment
+  - They were used to a climatically different environment.
   ili: i20141
   members:
   - climatically
@@ -1161,7 +1161,7 @@
   definition:
   - with the use of colloquial expressions
   example:
-  - this building is colloquially referred to as The Barn
+  - This building is colloquially referred to as The Barn.
   ili: i20146
   members:
   - colloquially
@@ -1172,7 +1172,7 @@
   definition:
   - with regard to computation
   example:
-  - computationally, this is a tricky problem
+  - Computationally, this is a tricky problem.
   ili: i20160
   members:
   - computationally
@@ -1181,8 +1181,8 @@
   definition:
   - in a conceptual manner
   example:
-  - he can no longer think conceptually
-  - conceptually, the idea is quite simple
+  - He can no longer think conceptually.
+  - Conceptually, the idea is quite simple.
   ili: i20165
   members:
   - conceptually
@@ -1200,7 +1200,7 @@
   definition:
   - in a didactic manner
   example:
-  - this is a didactically sound method
+  - This is a didactically sound method.
   ili: i20303
   members:
   - didactically
@@ -1220,7 +1220,7 @@
   definition:
   - with respect to home or family
   example:
-  - the housewife bored us with her domestically limited conversation
+  - The housewife bored us with her domestically limited conversation.
   ili: i20358
   members:
   - domestically
@@ -1229,7 +1229,7 @@
   definition:
   - with respect to the internal affairs of a government
   example:
-  - domestically, the president proposes a more moderate economic policy
+  - Domestically, the president proposes a more moderate economic policy.
   ili: i20359
   members:
   - domestically
@@ -1238,7 +1238,7 @@
   definition:
   - in an ecclesiastic manner
   example:
-  - the candidate was ecclesiastically endorsed
+  - The candidate was ecclesiastically endorsed.
   ili: i20384
   members:
   - ecclesiastically
@@ -1247,7 +1247,7 @@
   definition:
   - with respect to ecology
   example:
-  - ecologically speaking, this idea is brilliant; economically, it is a disaster
+  - Ecologically speaking, this idea is brilliant; economically, it is a disaster.
   ili: i20385
   members:
   - ecologically
@@ -1256,8 +1256,8 @@
   definition:
   - in an educational manner
   example:
-  - the assistant masters formed a committee of their own to consider what could be
-    done educationally for the town
+  - The assistant masters formed a committee of their own to consider what could be
+    done educationally for the town.
   ili: i20389
   members:
   - educationally
@@ -1266,7 +1266,7 @@
   definition:
   - for the environment
   example:
-  - the new recycling policy is environmentally safe
+  - The new recycling policy is environmentally safe.
   ili: i20415
   members:
   - environmentally
@@ -1275,7 +1275,7 @@
   definition:
   - in an evolutionary way; from an evolutionary point of view
   example:
-  - the mutation has been evolutionarily successful
+  - The mutation has been evolutionarily successful.
   ili: i20426
   members:
   - evolutionarily
@@ -1284,7 +1284,7 @@
   definition:
   - with respect to function
   example:
-  - the two units are functionally interdependent
+  - The two units are functionally interdependent.
   ili: i20521
   members:
   - functionally
@@ -1293,7 +1293,7 @@
   definition:
   - in a genealogical manner
   example:
-  - he charted his family tree genealogically
+  - He charted his family tree genealogically.
   ili: i20531
   members:
   - genealogically
@@ -1302,7 +1302,7 @@
   definition:
   - as sharing a common genus
   example:
-  - these animals are not related generically
+  - These animals are not related generically.
   ili: i20532
   members:
   - generically
@@ -1311,7 +1311,7 @@
   definition:
   - with respect to geology
   example:
-  - geologically speaking, this area is extremely interesting
+  - Geologically speaking, this area is extremely interesting.
   ili: i20535
   members:
   - geologically
@@ -1320,7 +1320,7 @@
   definition:
   - with respect to ideology
   example:
-  - ideologically, we do not see eye to eye
+  - Ideologically, we do not see eye to eye.
   ili: i20633
   members:
   - ideologically
@@ -1348,7 +1348,7 @@
   definition:
   - with regard to meter
   example:
-  - metrically, these poems are matched
+  - Metrically, these poems are matched.
   ili: i20894
   members:
   - metrically
@@ -1357,7 +1357,7 @@
   definition:
   - in a morphological manner; with regard to morphology
   example:
-  - these two plants are morphologically related
+  - These two plants are morphologically related.
   ili: i20912
   members:
   - morphologically
@@ -1376,7 +1376,7 @@
   definition:
   - with regard to nutrition
   example:
-  - nutritionally, her new diet is suicide
+  - Nutritionally, her new diet is suicide.
   ili: i20958
   members:
   - nutritionally
@@ -1385,9 +1385,9 @@
   definition:
   - in number; with regard to numbers
   example:
-  - in ten years' time the Oxbridge mathematicians, scientists, and engineers will
+  - In ten years' time the Oxbridge mathematicians, scientists, and engineers will
     not be much more significant numerically than the Oxbridge medical schools are
-    now
+    now.
   ili: i20959
   members:
   - numerically
@@ -1396,7 +1396,7 @@
   definition:
   - in a subjective way
   example:
-  - you cannot look at these facts subjectively
+  - You cannot look at these facts subjectively.
   ili: i20967
   members:
   - subjectively
@@ -1405,7 +1405,7 @@
   definition:
   - in respect to operation
   example:
-  - reported the machine operationally satisfactory
+  - … reported the machine operationally satisfactory
   - a well-trained staff that is operationally adequate
   ili: i20979
   members:
@@ -1415,7 +1415,7 @@
   definition:
   - with regard to organization
   example:
-  - organizationally, the conference was a disaster!
+  - Organizationally, the conference was a disaster!
   ili: i20987
   members:
   - organizationally
@@ -1424,7 +1424,7 @@
   definition:
   - with regard to perception
   example:
-  - this task is perceptually very difficult
+  - This task is perceptually very difficult.
   ili: i21023
   members:
   - perceptually
@@ -1433,7 +1433,7 @@
   definition:
   - with regard to pharmacology
   example:
-  - pharmacologically, this plant could have important applications
+  - Pharmacologically, this plant could have important applications.
   ili: i21035
   members:
   - pharmacologically
@@ -1442,7 +1442,7 @@
   definition:
   - in a philatelic manner
   example:
-  - the Post Office honors great Americans philatelically
+  - The Post Office honors great Americans philatelically.
   ili: i21038
   members:
   - philatelically
@@ -1452,7 +1452,7 @@
   - with regard to psychology
   example:
   - war that caught them in its toils either psychologically or physically
-  - the event was very damaging to the child psychologically
+  - The event was very damaging to the child psychologically.
   ili: i21133
   members:
   - psychologically
@@ -1470,8 +1470,8 @@
   definition:
   - in a qualitative manner
   example:
-  - this discoloration qualitatively suggests that the substance is low in inorganic
-    iron
+  - This discoloration qualitatively suggests that the substance is low in inorganic
+    iron.
   ili: i21146
   members:
   - qualitatively
@@ -1480,7 +1480,7 @@
   definition:
   - with regard to sociology
   example:
-  - sociologically speaking, this is an interesting phenomenon
+  - Sociologically speaking, this is an interesting phenomenon.
   ili: i21326
   members:
   - sociologically
@@ -1527,7 +1527,7 @@
   definition:
   - with regard to tactics
   example:
-  - the tactically useful province is still firmly in the rebels' hands
+  - The tactically useful province is still firmly in the rebels' hands.
   ili: i21424
   members:
   - tactically
@@ -1536,7 +1536,7 @@
   definition:
   - in a theological manner
   example:
-  - he dealt with the problem of evil theologically, not philosophically
+  - He dealt with the problem of evil theologically, not philosophically.
   ili: i21443
   members:
   - theologically
@@ -1545,7 +1545,7 @@
   definition:
   - as regards theology
   example:
-  - the candidate was found theologically sound
+  - The candidate was found theologically sound.
   ili: i21444
   members:
   - theologically
@@ -1554,7 +1554,7 @@
   definition:
   - according to tradition; in a traditional manner
   example:
-  - traditionally, we eat fried foods on Hanukah
+  - Traditionally, we eat fried foods on Hanukah.
   ili: i21447
   members:
   - traditionally
@@ -1563,8 +1563,8 @@
   definition:
   - with regard to topography
   example:
-  - the geological environment is the primary factor in determining the character
-    of a country not only topographically but historically
+  - The geological environment is the primary factor in determining the character
+    of a country not only topographically but historically.
   ili: i21468
   members:
   - topographically
@@ -1573,7 +1573,7 @@
   definition:
   - in a tropical manner
   example:
-  - it was tropically hot in the greenhouse
+  - It was tropically hot in the greenhouse.
   ili: i21484
   members:
   - tropically
@@ -1602,7 +1602,7 @@
   definition:
   - with regard to fundamentals although not concerning details
   example:
-  - in principle, we agree
+  - In principle, we agree.
   ili: i21645
   members:
   - in principle
@@ -1613,10 +1613,20 @@
   definition:
   - with respect to philosophy
   example:
-  - the movement is philosophically indebted to Rousseau
+  - The movement is philosophically indebted to Rousseau.
   ili: i21648
   members:
   - philosophically
+  partOfSpeech: r
+00507808-r:
+  definition:
+  - through inherent nature
+  example:
+  - He was naturally lazy.
+  ili: i21676
+  members:
+  - naturally
+  - by nature
   partOfSpeech: r
 00508084-r:
   definition:
@@ -1658,7 +1668,7 @@
   definition:
   - in a canonical manner
   example:
-  - the deacon was canonically inducted
+  - The deacon was canonically inducted.
   ili: i21740
   members:
   - canonically
@@ -1730,13 +1740,3 @@
   - tonally
   partOfSpeech: r
   source: Colloquial WordNet
-00507808-r:
-  definition:
-  - through inherent nature
-  example:
-  - he was naturally lazy
-  ili: i21676
-  members:
-  - naturally
-  - by nature
-  partOfSpeech: r
