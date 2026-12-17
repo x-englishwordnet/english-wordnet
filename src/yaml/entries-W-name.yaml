@@ -3124,5 +3124,26 @@ world:
     - value: wɵːld
       variety: NZ
     sense:
-    - id: 'world%1:17:00::'
+    - collocation:
+      - 'become%2:42:01::'
+      - 'destroy%2:36:00::'
+      - 'event%1:03:00::'
+      - 'explore%2:31:01::'
+      - 'game%1:04:00::'
+      - 'lead%2:38:01::'
+      - 'live%2:42:08::'
+      - 'man%1:05:00::'
+      - 'map%1:06:00::'
+      - 'people%1:14:03::'
+      - 'population%1:23:00::'
+      - 'price%1:21:00::'
+      - 'production%1:04:02::'
+      - 'round%2:38:00::'
+      - 'see%2:41:10::'
+      - 'stage%1:15:00::'
+      - 'tour%1:04:00::'
+      - 'tour%2:38:00::'
+      - 'travel%2:38:02::'
+      - 'war%1:26:00::'
+      id: 'world%1:17:00::'
       synset: 09293800-e

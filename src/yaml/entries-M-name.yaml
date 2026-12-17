@@ -6170,7 +6170,24 @@ Moon:
     - value: mun
       variety: US
     sense:
-    - id: 'moon%1:17:01::'
+    - collocation:
+      - 'appear%2:30:00::'
+      - 'body%1:17:00::'
+      - 'come_on%2:30:01::'
+      - 'cover%2:39:12::'
+      - 'crescent%1:25:00::'
+      - 'evening%1:28:00::'
+      - 'half%1:23:00::'
+      - 'hide%2:39:00::'
+      - 'life%1:19:00::'
+      - 'light%1:19:00::'
+      - 'orbit%2:38:00::'
+      - 'rise%2:38:08::'
+      - 'set%2:38:00::'
+      - 'spacecraft%1:06:00::'
+      - 'wane%2:30:01::'
+      - 'wax%2:30:01::'
+      id: 'moon%1:17:01::'
       is_pertainym_of:
       - 'cislunar%3:01:00::'
       - 'lunar%3:01:00::'

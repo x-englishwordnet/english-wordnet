@@ -9188,7 +9188,41 @@ Sumner:
 Sun:
   e:
     sense:
-    - id: 'sun%1:17:00::'
+    - collocation:
+      - 'appear%2:30:00::'
+      - 'beat%2:39:03::'
+      - 'beat_down%2:39:00::'
+      - 'beginning%1:15:00::'
+      - 'believer%1:18:00::'
+      - 'blaze%2:43:00::'
+      - 'body%1:17:00::'
+      - 'break_through%2:30:00::'
+      - 'broil%2:30:01::'
+      - 'burn%2:43:01::'
+      - 'climb%2:38:00::'
+      - 'come_on%2:30:01::'
+      - 'deity%1:18:00::'
+      - 'dip%2:38:01::'
+      - 'emerge%2:38:00::'
+      - 'explore%2:31:01::'
+      - 'flash%2:30:04::'
+      - 'glance%2:39:00::'
+      - 'glare%2:29:00::'
+      - 'hat%1:06:00::'
+      - 'mass%1:07:00::'
+      - 'move%2:30:00::'
+      - 'obscure%2:30:02::'
+      - 'ray%1:19:00::'
+      - 'rise%2:38:08::'
+      - 'sea%1:17:00::'
+      - 'set%2:38:00::'
+      - 'shade%1:26:00::'
+      - 'shine%2:43:00::'
+      - 'sink%2:38:01::'
+      - 'temperature%1:07:00::'
+      - 'universe%1:17:00::'
+      - 'vanish%2:39:00::'
+      id: 'sun%1:17:00::'
       synset: 09473312-e
 Sun Belt:
   e:
